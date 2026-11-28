@@ -1,0 +1,7 @@
+drake==1.56.0
+eaik==1.2.1
+numpy
+scipy
+networkx
+tqdm
+pytest
